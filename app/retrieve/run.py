@@ -2,7 +2,7 @@ from langchain_openai import OpenAIEmbeddings
 from langchain_community.vectorstores import FAISS
 
 from dotenv import load_dotenv
-from api.rag.config import VECTOR_DB_DIR
+from app.core.config import VECTOR_DB_DIR
 
 load_dotenv()
 
